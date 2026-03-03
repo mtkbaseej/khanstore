@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Life | Punjab Crescent High School</title>
+    <meta name="description" content="Explore activities and campus life at Punjab Crescent High School.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Jameel+Noori+Nastaleeq&family=Outfit:wght@300;400;600;700;800&family=Playfair+Display:ital,wght@0,600;1,600&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="contact-info">
+                <span><i class="fa-solid fa-phone"></i> +92 300 1234567</span>
+                <span><i class="fa-solid fa-envelope"></i> info@punjabcrescent.edu.pk</span>
+            </div>
+            <div class="news-ticker">
+                <span class="ticker-label">Latest:</span>
+                <marquee behavior="scroll" direction="left" scrollamount="5">
+                    Upcoming Sports Gala starting next week! Participate and show your spirit.
+                </marquee>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navigation -->
+    <header class="main-header" id="main-header">
+        <div class="container nav-wrapper">
+            <a href="index.html" class="logo">
+                <div class="logo-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                <div class="logo-text">
+                    <h1>Punjab Crescent</h1>
+                    <span>High School</span>
+                </div>
+            </a>
+
+            <button class="mobile-menu-btn" id="mobile-menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <nav class="main-nav" id="main-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="admissions.html">Admissions</a></li>
+                    <li><a href="results.html">Results</a></li>
+                    <li><a href="activities.html" class="active">Activities</a></li>
+                    <li><a href="fees.html">Fee Portal</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <div class="page-header"
+        style="background: linear-gradient(135deg, var(--green-light), var(--primary-color)); color: white; padding: 60px 0; text-align: center;">
+        <div class="container">
+            <h2>Campus Life</h2>
+            <p>Daily Activities & Events at Punjab Crescent</p>
+        </div>
+    </div>
+
+
+    <!-- Activities Gallery -->
+    <section id="activities" class="section">
+        <div class="container">
+            <div class="section-header text-center">
+                <div class="section-badge mx-auto">Campus Life</div>
+                <h2>Daily Activities & Events</h2>
+                <p>A glimpse into the vibrant life at Punjab Crescent High School.</p>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item large">
+                    <img src="images/activities.png" alt="Students in Ground"
+                        onerror="this.src=''; this.style.backgroundColor='#e0e0e0';">
+                    <div class="gallery-overlay">
+                        <h4>Annual Sports Gala</h4>
+                    </div>
+                </div>
+                <!-- Placeholders for other images, could use logic to load others -->
+                <div class="gallery-item">
+                    <img src="images/classroom.png" alt="Science Lab"
+                        onerror="this.src=''; this.style.backgroundColor='#e0e0e0';">
+                    <div class="gallery-overlay">
+                        <h4>Science Exhibition</h4>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="placeholder-img bg-green-light flex-center"
+                        style="height: 100%; display: flex; align-items: center; justify-content: center; background-color: #e8f5e9;">
+                        <i class="fa-solid fa-book-quran fa-3x text-green"></i>
+                    </div>
+                    <div class="gallery-overlay">
+                        <h4>Islamic Quiz Competition</h4>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="placeholder-img bg-gold-light flex-center"
+                        style="height: 100%; display: flex; align-items: center; justify-content: center; background-color: #fff8e1;">
+                        <i class="fa-solid fa-palette fa-3x text-gold"></i>
+                    </div>
+                    <div class="gallery-overlay">
+                        <h4>Arts & Crafts Day</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <div class="logo">
+                    <i class="fa-solid fa-graduation-cap text-gold fa-2x"></i>
+                    <h2 class="text-white">Punjab Crescent</h2>
+                </div>
+                <p>Providing quality education and fostering moral values in the heart of Punjab since 2000.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="admissions.html">Admissions</a></li>
+                    <li><a href="results.html">Results</a></li>
+                    <li><a href="fees.html">Fee Structure</a></li>
+                    <li><a href="contact.html">Contact Support</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h3>Contact Us</h3>
+                <ul>
+                    <li><i class="fa-solid fa-location-dot"></i> 123 Education Boulevard, Lahore, Punjab, Pakistan
+                    </li>
+                    <li><i class="fa-solid fa-phone"></i> +92 42 31234567</li>
+                    <li><i class="fa-solid fa-envelope"></i> info@punjabcrescent.edu.pk</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2026 Punjab Crescent High School. All Rights Reserved. Designed by AI.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
